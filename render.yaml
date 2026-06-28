@@ -8,4 +8,4 @@ service:
       - key: EMAIL
         value: "24f1002052@ds.study.iitm.ac.in"
       - key: ALLOWED_ORIGIN
-        value: "https://exam.sanand.workers.dev/tds-2026-05-ga2"
+        value: "https://dash-g1cqin.example.com"
